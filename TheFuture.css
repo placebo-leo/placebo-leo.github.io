@@ -1,0 +1,354 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Exo+2:wght@300;400;600&display=swap');
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    color: #C8D6E5;
+    background-color: #070B14;
+    background-image: radial-gradient(circle at top center, #0F1C36 0%, #070B14 75%);
+    font-family: 'Exo 2', sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Main wrapper */
+
+#mainwrapper {
+    background-color: #0D1322;
+    width: 80%;
+    margin: 20px auto;
+    overflow: auto;
+    border: 1px solid #1E3A5F;
+    border-radius: 8px;
+    box-shadow: 0 0 25px rgba(0, 240, 255, 0.15);
+    position: relative;
+}
+
+/* Header */
+
+header {
+    color: #00F0FF;
+    background: linear-gradient(90deg, #0A101D 0%, #13223D 100%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 2%;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 20px;
+    border-bottom: 2px solid #00F0FF;
+    box-shadow: 0 2px 12px rgba(0, 240, 255, 0.2);
+}
+
+header #logo {
+    width: 28%;
+    color: #00F0FF;
+    height: 60px;
+    background-image: url('logomockup.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: left center;
+}
+
+header #logo:hover {
+    background-image: url('logomockupHover.png');
+}
+
+header #logo img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+header #logo .logo-hover {
+    display: none;
+}
+
+header #logo:hover .logo-default {
+    display: none;
+}
+
+header #logo:hover .logo-hover {
+    display: block;
+}
+
+header nav {
+    width: 68%;
+    text-align: right;
+}
+
+header nav a {
+    color: #00F0FF;
+    text-decoration: none;
+    padding: 6px 12px;
+    margin-left: 8px;
+    border-radius: 4px;
+    transition: all 0.25s ease;
+    letter-spacing: 1px;
+}
+
+header nav a:hover,
+header nav a.active {
+    color: #FFFFFF;
+    background-color: rgba(0, 240, 255, 0.12);
+    text-shadow: 0 0 10px #00F0FF;
+    box-shadow: inset 0 0 8px rgba(0, 240, 255, 0.3);
+}
+
+/* Main content */
+
+#content {
+    display: block;
+    width: 100%;
+}
+
+#mainContent {
+    float: none;
+    width: 100%;
+    padding: 25px 3%;
+}
+
+#mainContent h1,
+#mainContent h2 {
+    color: #00F0FF;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    letter-spacing: 1.5px;
+    text-shadow: 0 0 10px rgba(0, 240, 255, 0.45);
+    margin-top: 0;
+}
+
+#mainContent h3 {
+    color: #A855F7;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-top: 28px;
+    border-left: 3px solid #A855F7;
+    padding-left: 10px;
+}
+
+#mainContent p {
+    color: #C8D6E5;
+    font-family: 'Exo 2', sans-serif;
+    font-size: 15.5px;
+    text-align: justify;
+    line-height: 1.75;
+    text-indent: 1.5em;
+}
+
+/* Mass transfer comparison table */
+
+.tg {
+    width: 100%;
+    max-width: 100%;
+    display: block;
+    overflow-x: auto;
+    border-collapse: collapse;
+    margin: 24px 0;
+    background-color: #0A101D;
+    border-radius: 6px;
+}
+
+.tg th,
+.tg td {
+    border: 1px solid #1E3A5F;
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.tg th {
+    background-color: #13223D;
+    color: #00F0FF;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.tg td {
+    color: #C8D6E5;
+    font-family: 'Exo 2', sans-serif;
+    font-size: 14.5px;
+    line-height: 1.55;
+}
+
+.tg tbody tr:nth-child(even) {
+    background-color: rgba(19, 34, 61, 0.35);
+}
+
+/* Author / Future Fact box */
+
+#authorInfo {
+    background: linear-gradient(135deg, #131D36 0%, #1B1638 100%);
+    border: 1px solid #3B2D71;
+    border-left: 4px solid #A855F7;
+    border-radius: 6px;
+    margin: 24px 0;
+    padding: 6px 0;
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.15);
+}
+
+#authorInfo h2,
+#authorInfo p {
+    padding-left: 2.5%;
+    padding-right: 2.5%;
+    text-indent: 0;
+}
+
+#authorInfo h2 {
+    padding-top: 8px;
+    margin-bottom: 4px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 20px;
+    color: #D8B4FE;
+    text-shadow: 0 0 8px rgba(168, 85, 247, 0.5);
+}
+
+#authorInfo p {
+    padding-bottom: 10px;
+    margin-top: 4px;
+    font-size: 14.5px;
+    color: #E2E8F0;
+}
+
+/* Footer bar */
+
+#footerbar {
+    height: 18px;
+    clear: both;
+    background: linear-gradient(90deg, #0A101D 0%, #13223D 50%, #0A101D 100%);
+    border-top: 1px solid #00F0FF;
+    width: 100%;
+	
+}
+/* Unvisited link */
+a:link {
+  color: teal;
+}
+
+/* Visited link */
+a:visited {
+  color: purple;
+}
+
+/* Mouse over link */
+a:hover {
+  color: lightseagreen;
+}
+
+
+
+/* Mobile and tablet search box */
+
+.notOnDesktop {
+    display: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Tablet view */
+
+@media screen and (max-width: 769px) {
+    .notOnDesktop {
+        display: block;
+        text-align: right;
+        padding: 8px;
+        width: 96%;
+    }
+
+    .notOnDesktop input {
+        height: 28px;
+        background-color: #070B14;
+        color: #00F0FF;
+        border: 1px solid #00F0FF;
+        border-radius: 4px;
+        padding: 0 8px;
+    }
+
+    #content {
+        display: block;
+    }
+
+    #mainContent {
+        width: 100%;
+        padding: 15px 3%;
+    }
+
+    header {
+        width: 100%;
+        font-size: 17px;
+    }
+}
+
+/* Mobile view */
+
+@media screen and (max-width: 480px) {
+    body {
+        padding: 5px;
+    }
+
+    #mainwrapper {
+        width: 100%;
+        margin: 0;
+    }
+
+    header {
+        display: block;
+        text-align: center;
+    }
+
+    header #logo {
+        width: 96%;
+        margin: 0 auto 8px;
+        background-position: center;
+    }
+
+    header nav {
+        text-align: center;
+        background-color: #070B14;
+        width: 100%;
+        padding: 10px 4px;
+        border-radius: 4px;
+    }
+
+    header nav a {
+        display: inline-block;
+        margin: 2px 4px;
+        font-size: 14px;
+    }
+
+    #mainContent {
+        width: 100%;
+        padding: 15px 4%;
+    }
+
+    .notOnDesktop {
+        width: 100%;
+        text-align: center;
+        padding: 8px 0;
+    }
+
+    .notOnDesktop input {
+        width: 80%;
+        text-align: center;
+    }
+
+    #mainContent h1,
+    #mainContent h2 {
+        font-size: 24px;
+    }
+
+    #mainContent h3 {
+        font-size: 18px;
+    }
+}
