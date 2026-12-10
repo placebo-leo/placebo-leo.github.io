@@ -102,15 +102,82 @@
       <h3>Medical &amp; Biometric Integration</h3>
       <p>Future display tech is also transforming healthcare and accessibility. Smart contact lenses with embedded micro-displays can provide real-time biometric alerts and heads-up navigation, while experimental cortical visual prostheses transmit camera data directly to the brain's visual cortex to restore functional sight to patients with severe optical nerve damage.</p>
 		
+      <h3>Time Traveler Feedback</h3>
+      <form id="timeTravelerSurvey" action="#" method="post">
+        <p>
+          <label for="visitorName">Visitor Name:</label><br>
+          <input type="text" id="visitorName" name="visitorName" required>
+        </p>
+
+        <p>
+          <label for="favoriteEra">Favorite Display Era:</label><br>
+          <select id="favoriteEra" name="favoriteEra">
+            <option value="CRT">CRT</option>
+            <option value="LCD">LCD</option>
+            <option value="Micro-LED">Micro-LED</option>
+            <option value="Spatial Displays">Spatial Displays</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="futureComments">Comments / Future Predictions:</label><br>
+          <textarea id="futureComments" name="futureComments" rows="5" cols="40"></textarea>
+        </p>
+
+        <p>
+          <button type="submit">Submit Survey</button>
+        </p>
+        <p id="surveyMessage" role="status" aria-live="polite"></p>
+      </form>
+
     </section>
 
     <!--<section id="sidebar">
     </section>
   </div>-->
+	 <!-- <p>&nbsp;Sources: <a href="https://onlinelibrary.wiley.com/doi/10.1002/lpor.202100427"> Recent Progress in Micro-LED-Based Display Technologies</a>,<a href="https://www.nature.com/articles/s41377-020-0341-9"> Mini-LED, Micro-LED and OLED displays: present status and future perspectives</a></p>-->
 
-  <div id="footerbar">
-	  <p>&nbsp;Sources: <a href="https://onlinelibrary.wiley.com/doi/10.1002/lpor.202100427"> Recent Progress in Micro-LED-Based Display Technologies</a>,<a href="https://www.nature.com/articles/s41377-020-0341-9"> Mini-LED, Micro-LED and OLED displays: present status and future perspectives</a></p>
+  <div id="footerbar" >
+	 <p>&nbsp;Sources: <a href="https://onlinelibrary.wiley.com/doi/10.1002/lpor.202100427"> Recent Progress in Micro-LED-Based Display Technologies</a>,<a href="https://www.nature.com/articles/s41377-020-0341-9"> Mini-LED, Micro-LED and OLED displays: present status and future perspectives</a></p>
 	  </div>
 </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const survey = document.getElementById("timeTravelerSurvey");
+
+      if (!survey) return;
+
+      const visitorName = document.getElementById("visitorName");
+      const favoriteEra = document.getElementById("favoriteEra");
+      const futureComments = document.getElementById("futureComments");
+      const message = document.getElementById("surveyMessage");
+
+      survey.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        if (!survey.checkValidity()) {
+          survey.reportValidity();
+          return;
+        }
+
+        const name = visitorName.value.trim();
+
+        if (!name) {
+          visitorName.setCustomValidity("Please enter your name.");
+          visitorName.reportValidity();
+          visitorName.setCustomValidity("");
+          return;
+        }
+
+        message.textContent =
+          "Thank you, " + name + "! Your feedback has been recorded on this page. " +
+          "Favorite display era: " + favoriteEra.value + ".";
+
+        survey.reset();
+      });
+    });
+  </script>
+
 </body>
 </html>
