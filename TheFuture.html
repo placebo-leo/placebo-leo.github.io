@@ -127,7 +127,6 @@
         <p>
           <button type="submit">Submit Survey</button>
         </p>
-        <p id="surveyMessage" role="status" aria-live="polite"></p>
       </form>
 
     </section>
@@ -135,49 +134,10 @@
     <!--<section id="sidebar">
     </section>
   </div>-->
-	 <!-- <p>&nbsp;Sources: <a href="https://onlinelibrary.wiley.com/doi/10.1002/lpor.202100427"> Recent Progress in Micro-LED-Based Display Technologies</a>,<a href="https://www.nature.com/articles/s41377-020-0341-9"> Mini-LED, Micro-LED and OLED displays: present status and future perspectives</a></p>-->
 
-  <div id="footerbar" >
-	 <p>&nbsp;Sources: <a href="https://onlinelibrary.wiley.com/doi/10.1002/lpor.202100427"> Recent Progress in Micro-LED-Based Display Technologies</a>,<a href="https://www.nature.com/articles/s41377-020-0341-9"> Mini-LED, Micro-LED and OLED displays: present status and future perspectives</a></p>
+  <div id="footerbar">
+	  <p>&nbsp;Sources: <a href="https://onlinelibrary.wiley.com/doi/10.1002/lpor.202100427"> Recent Progress in Micro-LED-Based Display Technologies</a>,<a href="https://www.nature.com/articles/s41377-020-0341-9"> Mini-LED, Micro-LED and OLED displays: present status and future perspectives</a></p>
 	  </div>
 </div>
-
-  <script>
-    document.addEventListener("DOMContentLoaded", function () {
-      const survey = document.getElementById("timeTravelerSurvey");
-
-      if (!survey) return;
-
-      const visitorName = document.getElementById("visitorName");
-      const favoriteEra = document.getElementById("favoriteEra");
-      const futureComments = document.getElementById("futureComments");
-      const message = document.getElementById("surveyMessage");
-
-      survey.addEventListener("submit", function (event) {
-        event.preventDefault();
-
-        if (!survey.checkValidity()) {
-          survey.reportValidity();
-          return;
-        }
-
-        const name = visitorName.value.trim();
-
-        if (!name) {
-          visitorName.setCustomValidity("Please enter your name.");
-          visitorName.reportValidity();
-          visitorName.setCustomValidity("");
-          return;
-        }
-
-        message.textContent =
-          "Thank you, " + name + "! Your feedback has been recorded on this page. " +
-          "Favorite display era: " + favoriteEra.value + ".";
-
-        survey.reset();
-      });
-    });
-  </script>
-
 </body>
 </html>
