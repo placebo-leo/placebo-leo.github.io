@@ -241,7 +241,6 @@ header.shift-header nav {
   display: block;
   width: 100%;
   max-width: 100%;
-  overflow-x: auto;
   margin: 18px 0;
   background: #ffffff;
 }
@@ -249,7 +248,7 @@ header.shift-header nav {
 .table-wrap table {
   display: table;
   width: 100%;
-  min-width: 520px;
+  table-layout: fixed;
   border-collapse: collapse;
   background: #ffffff;
   color: #111827;
@@ -261,24 +260,29 @@ header.shift-header nav {
   background: linear-gradient(180deg, #e8f1fb 0%, #c8dcf2 100%);
 }
 
-.table-wrap th {
+.table-wrap th,
+.table-wrap td {
   display: table-cell;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  text-align: left;
+  vertical-align: top;
+  padding: 8px 10px;
+}
+
+.table-wrap th {
   color: #0b2545;
   font-weight: 700;
   border: 1px solid #6b8cae;
-  padding: 8px 10px;
-  text-align: left;
-  vertical-align: top;
 }
 
 .table-wrap td {
-  display: table-cell;
   color: #111827;
   background-color: #ffffff;
   border: 1px solid #9db4cc;
-  padding: 8px 10px;
-  text-align: left;
-  vertical-align: top;
   line-height: 1.5;
 }
 

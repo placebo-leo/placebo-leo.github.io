@@ -22,7 +22,7 @@ body {
     background-color: #0D1322;
     width: 80%;
     margin: 20px auto;
-    overflow: auto;
+    overflow:;
     border: 1px solid #1E3A5F;
     border-radius: 8px;
     box-shadow: 0 0 25px rgba(0, 240, 255, 0.15);
@@ -218,7 +218,79 @@ header nav a.active {
     font-size: 14.5px;
     color: #E2E8F0;
 }
+/* Time Traveler Feedback */
 
+#feedbackBox {
+    background: linear-gradient(135deg, #0A101D 0%, #13223D 100%);
+    border: 1px solid #1E3A5F;
+    border-left: 4px solid #00F0FF;
+    border-radius: 6px;
+    margin: 20px 0 28px;
+    padding: 18px 2.5%;
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.12);
+}
+
+#timeTravelerSurvey p {
+    text-align: left;
+    text-indent: 0;
+    margin: 0 0 16px;
+}
+
+#timeTravelerSurvey label {
+    display: inline-block;
+    color: #00F0FF;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+}
+
+#timeTravelerSurvey input[type="text"],
+#timeTravelerSurvey select,
+#timeTravelerSurvey textarea {
+    width: 100%;
+    max-width: 520px;
+    background-color: #070B14;
+    color: #E2E8F0;
+    border: 1px solid #1E3A5F;
+    border-radius: 4px;
+    padding: 10px 12px;
+    font-family: 'Exo 2', sans-serif;
+    font-size: 15px;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+#timeTravelerSurvey textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+#timeTravelerSurvey input[type="text"]:focus,
+#timeTravelerSurvey select:focus,
+#timeTravelerSurvey textarea:focus {
+    outline: none;
+    border-color: #00F0FF;
+    box-shadow: 0 0 10px rgba(0, 240, 255, 0.25);
+}
+
+#timeTravelerSurvey button[type="submit"] {
+    background: linear-gradient(90deg, #13223D 0%, #1E3A5F 100%);
+    color: #00F0FF;
+    border: 1px solid #00F0FF;
+    border-radius: 4px;
+    padding: 10px 22px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+#timeTravelerSurvey button[type="submit"]:hover {
+    color: #FFFFFF;
+    background-color: rgba(0, 240, 255, 0.16);
+    box-shadow: 0 0 12px rgba(0, 240, 255, 0.35);
+}
 /* Footer bar */
 
 #footerbar {
@@ -297,10 +369,16 @@ img {
         padding: 5px;
     }
 
-    #mainwrapper {
-        width: 100%;
-        margin: 0;
-    }
+ #mainwrapper {
+    background-color: #0D1322;
+    width: 80%;
+    margin: 20px auto;
+    overflow: hidden;
+    border: 1px solid #1E3A5F;
+    border-radius: 8px;
+    box-shadow: 0 0 25px rgba(0, 240, 255, 0.15);
+    position: relative;
+}
 
     header {
         display: block;
